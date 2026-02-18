@@ -8,11 +8,13 @@
     <language>en</language>
     <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>About Surya Athota</title>
+      <title>About Me</title>
       <link>http://localhost:1313/about/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/about/</guid>
-      <description>&lt;p&gt;Hello, I&amp;rsquo;m Surya Athota, a Software Engineer focused on building Java based Enterprise applications.&lt;/p&gt;</description>
+      <description>&lt;p&gt;I&amp;rsquo;m Surya Athota, a Senior Java Developer based in Atlanta, GA.&lt;br&gt;
+I specialize in building enterprise‑level applications using Java, Spring Boot, Microservices, AWS, and modern frontend technologies like React.&lt;/p&gt;
+&lt;p&gt;I enjoy solving complex problems, designing scalable systems, and collaborating with teams to deliver impactful software.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
